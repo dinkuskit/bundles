@@ -4,6 +4,28 @@
   "description": "Mix-and-match products for AICommerce on EmDash",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": ">=24.15.0 <25"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "node scripts/no-explicit-any.mjs",
+    "test": "node --test tests/multipack-math.test.ts tests/workflows/clawsweeper-comment-admission.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "typescript": "6.0.3"
+  },
+  "dinkuskit": {
+    "commerceSdk": {
+      "package": "@dinkuskit/commerce-sdk",
+      "range": "0.0.0",
+      "status": "reserved-unpublished"
+    }
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
