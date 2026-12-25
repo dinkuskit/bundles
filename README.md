@@ -2,11 +2,11 @@
 
 `* * *`
 
-Mix-and-match products for AICommerce on EmDash: selection, pricing, inventory,
+Mix-and-match products for DinkusKit Commerce on EmDash: selection, pricing, inventory,
 shipping, fulfillment, and immutable order configuration. Planned package:
 `@dinkuskit/bundles`.
 
-AICommerce owns the generic parent/child line graph and checkout lifecycle.
+DinkusKit Commerce owns the generic parent/child line graph and checkout lifecycle.
 This extension adds the optional Mix-and-Match product type, admin and
 storefront configuration, and Woo migration. Stores that do not sell composed
 products do not need it.
@@ -29,9 +29,8 @@ first product boundary.
 Public design stub. There is no installable plugin or published npm package yet.
 The package manifest is private at `0.0.0` to prevent accidental publication.
 
-Part of [Dinkus](https://github.com/dinkuskit): blocks, AICommerce, commerce
-extensions, and templates for [EmDash](https://github.com/emdash-cms/emdash)
-sites. Commerce extensions depend on AICommerce; blocks and templates remain
-independently usable.
+Part of [DinkusKit](https://github.com/dinkuskit): commerce plugins and store
+starter for [EmDash](https://github.com/emdash-cms/emdash) sites. Commerce
+extensions depend on DinkusKit Commerce.
 
 Under construction, dogfooding in the open. MIT.
