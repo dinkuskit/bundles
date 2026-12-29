@@ -1,36 +1,24 @@
-# bundles
+# DinkusKit Bundles
 
-`* * *`
+**Design proposal.** There is no installable plugin yet. The planned
+`@dinkuskit/bundles` package is private at `0.0.0`.
 
-Mix-and-match products for DinkusKit Commerce on EmDash: selection, pricing, inventory,
-shipping, fulfillment, and immutable order configuration. Planned package:
-`@dinkuskit/bundles`.
+Imagine a shop offering a box of six teas. A shopper picks three mint,
+two ginger and one lemon. The store needs to price one box while keeping
+track of all six items for stock, packing and refunds.
 
-DinkusKit Commerce owns the generic parent/child line graph and checkout lifecycle.
-This extension adds the optional Mix-and-Match product type, admin and
-storefront configuration, and Woo migration. Stores that do not sell composed
-products do not need it.
+## What the plugin would do
 
-## Planned boundary
+- Let merchants set an exact count or a range, allow repeated variants
+  and choose a fixed box price or per-item pricing.
+- Record the shopper’s choices on the order so later changes to the offer
+  leave the purchase intact.
+- Ask the inventory provider to reserve all selected items together.
+  Preserve the information needed for discounts, shipping, tax and refunds.
 
-- exact or min/max integer selections with repeated concrete variations;
-- fixed or per-item pricing without flattening child economic identity;
-- versioned cart configuration and immutable purchased snapshots;
-- atomic inventory reservation of the complete child-SKU vector;
-- explicit external-promotion eligibility, shipping, tax, and refund facts;
-- Woo Mix-and-Match import and parity fixtures;
-- the same audited application services behind EmDash admin, REST, and MCP.
+[Commerce](https://github.com/dinkuskit/commerce) would keep ownership of the cart,
+order lines and checkout. The proposal also covers WooCommerce Mix and
+Match imports and shared rules for EmDash admin, REST and MCP.
+General product configurators and manufacturing kits are outside this scope.
 
-Composite/configurator products and general manufacturing kits are outside the
-first product boundary.
-
-## Status
-
-Public design stub. There is no installable plugin or published npm package yet.
-The package manifest is private at `0.0.0` to prevent accidental publication.
-
-Part of [DinkusKit](https://github.com/dinkuskit): commerce plugins and store
-starter for [EmDash](https://github.com/emdash-cms/emdash) sites. Commerce
-extensions depend on DinkusKit Commerce.
-
-Under construction, dogfooding in the open. MIT.
+[DinkusKit roadmap](https://github.com/dinkuskit/.github/blob/main/ROADMAP.md) · MIT
